@@ -229,7 +229,7 @@ def of(e):
         if has('pulldown'): return [M('swing', 'Leaning far back', 'back', 'side', add(1, 0, lean=-20, bend=-6)), half('Bar stops too high' if arm == 'on' else 'Hands stop too high', 'elbows', .5), shrug() if has('lat-pulldown', 'narrow') and not has('single-arm') else M('hunch', 'Chest caves in', 'chest', 'side', add(1, 0, bend=25, lean=-6, nod=-5, sh=(0, .02, .02)))]
         if has('hang', 'scapular'): return [M('neck', 'Head pokes forward', 'neck', 'side', add(1, 1, nod=30)), M('knees', 'Knees pull up', 'hips', 'side', add(1, 1, hf=42, kb=55))]
         if has('muscle-up'): return [M('kick', 'Legs kick to help', 'hips', 'side', add(1, 0, hf=48, kb=30, lean=-7)), M('neck', 'Chin reaches for the bar', 'neck', 'side', add(1, 0, nod=-32)), TEMPO]
-        if has('foot-assisted', 'machine-assisted', 'band-assisted', 'weighted'): return [half('Chin stays below the bar', 'elbows', .5), M('neck', 'Chin reaches for the bar', 'neck', 'side', add(1, 0, nod=-32)), TEMPO]
+        if has('foot-assisted', 'machine-assisted', 'band-assisted', 'weighted', 'negative'): return [half('Chin stays below the bar', 'elbows', .5), M('neck', 'Chin reaches for the bar', 'neck', 'side', add(1, 0, nod=-32)), TEMPO]
         if has('l-sit'): return [half('Chin stays below the bar', 'elbows', .5), M('legs', 'Legs drop', 'hips', 'side', add(1, .5, hf=-34)), M('neck', 'Chin reaches for the bar', 'neck', 'side', add(1, 0, nod=-32))]
         return [half('Chin stays below the bar', 'elbows', .5), M('kick', 'Legs kick to help', 'hips', 'side', add(1, 0, hf=48, kb=30, lean=-7)), M('neck', 'Chin reaches for the bar', 'neck', 'side', add(1, 0, nod=-32))]
     if set_ == 'm_core': return core(e, has, arm)
