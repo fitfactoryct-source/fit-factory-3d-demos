@@ -140,6 +140,14 @@ HOLDS = re.compile(r'hold|plank|hang|wall-sit|balance|stretch|test|isometric|rkc
 
 def of(e):
     """The mistakes of an exercise, most common first."""
+    return [m for m in _of(e) if (e['id'], m[0]) not in SKIP]
+
+
+# Fit Factory: these wrong forms push the body into the equipment, so they are left out.
+SKIP = {(i, 'over') for i in ('dumbbell-sumo-deadlift', 'landmine-barbell-deadlift', 'bench-frog-barbell-glute', 'thrust-to-abduction')}
+
+
+def _of(e):
     s, i, set_ = e['spec'], e['id'], e['set']; m = s['modes']; arm = m.get('arm', m.get('armL', 'fk')); legs = m.get('leg', m.get('legL', 'plant')); has = lambda *w: any(x in i for x in w); base = s['base'] if isinstance(s['base'], dict) else {}
     lean = max([float(k.get('lean', base.get('lean', 0))) for k in s['keys']]); one = has('single-arm', 'single-leg', 'alternating', 'unilateral')
     if set_ == 'a_squat':

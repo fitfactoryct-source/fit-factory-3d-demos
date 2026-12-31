@@ -13,7 +13,7 @@ also MIT: [data/equipment/gym3d-LICENSE.txt](data/equipment/gym3d-LICENSE.txt).
 
 New movements are written as code in [motions/sets/z_fitfactory.py](motions/sets/z_fitfactory.py) and
 `motions/sets/zz_ff_A.py` to `zz_ff_D.py` (about 260 more), in the same style as the other sets, and built with the
-same tools. `motions/mistakes.py` has one change: a negative pull-up gets the assisted pull-up mistakes (no leg kick).
+same tools. `motions/mistakes.py` has two changes: a negative pull-up gets the assisted pull-up mistakes (no leg kick), and four of our movements skip the "leaning back at the top" mistake, which pushed the body into the equipment.
 
 ```bash
 pip install numpy          # numba is optional and makes builds faster

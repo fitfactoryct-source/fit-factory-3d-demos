@@ -29275,11 +29275,6 @@
     "id": "squat",
     "label": "Hips start too low",
     "region": "hips"
-   },
-   {
-    "id": "over",
-    "label": "Leaning back at the top",
-    "region": "back"
    }
   ],
   "frames": 114,
@@ -29547,11 +29542,6 @@
     "id": "squat",
     "label": "Hips start too low",
     "region": "hips"
-   },
-   {
-    "id": "over",
-    "label": "Leaning back at the top",
-    "region": "back"
    }
   ],
   "frames": 114,
@@ -29769,11 +29759,6 @@
     "id": "squat",
     "label": "Hips start too low",
     "region": "hips"
-   },
-   {
-    "id": "over",
-    "label": "Leaning back at the top",
-    "region": "back"
    }
   ],
   "frames": 102,
@@ -29849,11 +29834,6 @@
     "id": "squat",
     "label": "Hips start too low",
     "region": "hips"
-   },
-   {
-    "id": "over",
-    "label": "Leaning back at the top",
-    "region": "back"
    }
   ],
   "frames": 138,
